@@ -1,0 +1,25 @@
+# Backup files
+*.bak
+*~
+
+# QuestaSim generated files
+sim/work/
+sim/transcript
+sim/*.wlf
+sim/*.log
+
+# Quartus generated files
+synth/db/
+synth/incremental_db/
+synth/output_files/*
+synth/simulation/
+synth/*.qws
+
+# General generated files
+.DS_Store
+*.tmp
+
+
+# Generated waveform files
+sim/*.vcd
+sim/*.mpf

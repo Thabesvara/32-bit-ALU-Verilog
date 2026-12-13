@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Sun Dec 13 10:17:02 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : alu_32bit
+Top-level Entity Name : alu_32bit
+Family : Cyclone IV E
+Total logic elements : 819
+    Total combinational functions : 819
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 104
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
